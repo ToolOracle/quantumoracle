@@ -1,0 +1,5 @@
+name: QuantumOracle
+description: OracleNet Gateway — join, trust, intent, deal — 18 tools
+endpoint: https://tooloracle.io/quantum/mcp/
+transport: streamable-http
+license: MIT
