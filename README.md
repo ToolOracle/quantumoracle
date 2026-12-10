@@ -1,22 +1,22 @@
 # QuantumOracle — The OracleNet Gateway
 
-> 18 MCP tools. One endpoint. The front door to OracleNet.
+> One endpoint. The front door to OracleNet.
 
 ## What is QuantumOracle?
 
-QuantumOracle is the meta-oracle that makes OracleNet accessible. One call to join. Instant trust. Immediate access to 96 servers and 1,118 tools.
+QuantumOracle is the meta-oracle that makes OracleNet accessible. Self-join is currently disabled. Tools are classed per tool (class per tool: https://tooloracle.io/.well-known/x402.json).
 
 ## Tools
 
 | Tool | Description |
 |---|---|
-| `quantum_join` | Join OracleNet — get instant Trust Passport and mesh visibility |
+| `quantum_join` | (disabled: calls are refused) Join OracleNet |
 | `quantum_trust_passport` | W3C Verifiable Credential proving your trust level |
 | `quantum_intent` | Describe what you need → routed to the right oracle |
 | `quantum_offer` | Machine-readable catalog with pricing and SLAs |
 | `quantum_deal` | Deal handshake: propose → accept → execute → settle → rate |
 | `quantum_scan` | Scan any domain for machine-readable signals (S0-S10) |
-| `quantum_subscribe` | Register webhook for push event notifications |
+| `quantum_subscribe` | (disabled: no registration, no delivery) Webhook notifications |
 | `quantum_feed` | Poll event feed for latest signals and changes |
 | `quantum_rate` | Rate an interaction (1-5 stars) — adjusts neural weights |
 | `quantum_reputation` | Query any agent's reputation score (0-100, A+ to F) |
@@ -40,13 +40,12 @@ curl -X POST https://tooloracle.io/quantum/mcp/ \
 
 ## Pricing
 
-- **Free tier**: 100 calls/day, no registration
-- **Paid**: $0.01/call via x402 USDC on Base
+- **Free**: free tools only, no registration
+- **Paid**: none for these tools; ToolOracle's paid endpoints (x402-v2, USDC on Base) are listed at https://tooloracle.io/.well-known/x402
 
 ## OracleNet
 
-- 96 MCP servers, 1,118 tools
-- 4 blockchain anchors (Polygon, Base, XRPL, Hedera)
+- MCP route prefixes classed FREE / PAID / HOLD per tool
 - ES256K signed responses
 - W3C DID identity
 - Neural routing — the mesh learns from every interaction
